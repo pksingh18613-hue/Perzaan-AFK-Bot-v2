@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": " sg-2.anvil-mc.com",
-    "port":7872 ,
+    "ip": "pixelplains326.mcsh.gg",
+    "port":25565 ,
     "version": "1.21.1"
   },
   "position": {
